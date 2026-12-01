@@ -1,0 +1,14 @@
+[project]
+name = "drone-security-analyst"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Prototype Drone Security Analyst Agent: telemetry + frame analysis, frame index, rule-based alerts, Q&A agent."
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+llm = ["langchain-core", "langgraph", "langchain-anthropic"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
